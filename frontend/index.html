@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0d0f12" />
+    <meta name="description" content="DaLvEn SENTINEL — local-first intelligence investigation and digital forensics workstation" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23101317'/%3E%3Cpath d='M16 4 27 8v8c0 6.5-4.6 10.6-11 12C9.6 26.6 5 22.5 5 16V8z' fill='none' stroke='%23b23b3b' stroke-width='2'/%3E%3Ccircle cx='16' cy='15.5' r='3' fill='none' stroke='%23d9dde2' stroke-width='1.8'/%3E%3Cpath d='M16 18.5v5' stroke='%23d9dde2' stroke-width='1.8'/%3E%3C/svg%3E"
+    />
+    <title>DaLvEn SENTINEL</title>
+    <script>
+      (function () {
+        try {
+          var lang = localStorage.getItem("sentinel.lang");
+          if (lang === "ar") {
+            document.documentElement.lang = "ar";
+            document.documentElement.dir = "rtl";
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
